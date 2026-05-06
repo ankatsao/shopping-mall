@@ -1,0 +1,7 @@
+[project]
+name = "shopping-mall"
+version = "0.1.0"
+description = "An AI-powered clothing e-commerce platform featuring an agentic shopping assistant. Users can browse products, receive personalized recommendations, and manage purchases or refunds entirely through natural language conversation."
+readme = "README.md"
+requires-python = ">=3.11.14"
+dependencies = []
